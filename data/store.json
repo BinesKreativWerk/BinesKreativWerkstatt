@@ -12,7 +12,7 @@
       "name": "Schöne Perlen Stifte ab 5.80€  ",
       "category": "Perlenstifte & Zubehör",
       "price": 0,
-      "priceOnRequest": false,
+      "priceOnRequest": true,
       "image": "assets/products/whatsapp-image-2026-10-01-at-11-30-31-3.jpeg",
       "images": [
         "assets/products/whatsapp-image-2026-10-01-at-11-30-31-3.jpeg",
@@ -103,7 +103,7 @@
       "visible": true,
       "customizable": false,
       "featured": true,
-      "stock": 151,
+      "stock": 215,
       "sku": "BKW-8510",
       "sort": 3,
       "weightGrams": 0,
